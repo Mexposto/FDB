@@ -12,7 +12,7 @@ export default function HomePage() {
         <CanvasVideo src="/droneloop.webm" />
         <LogoWithScrollEffect />
       </main>
-      <IntroSection />
+      {/* <IntroSection /> */}
       <ArchivePreviewSection />
     </>
   );
